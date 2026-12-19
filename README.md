@@ -22,4 +22,4 @@ link: https://karaokekings.netlify.app/
 
 ## Contact me
 📩 fredjayson348@gmail.com
-🐦 [@fred65075](https://x.com/fred65075)
+🐦🐦 [@fredkekeli21](https://x.com/fredkekeli21)
