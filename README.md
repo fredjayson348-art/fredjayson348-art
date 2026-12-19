@@ -18,6 +18,7 @@ Built with: Python, Flask, SQLite, JavaScript
 
 ## Currently building
 🎬 Entertainment Kings
+link: https://karaokekings.netlify.app/
 
 ## Contact me
 📩 fredjayson348@gmail.com
