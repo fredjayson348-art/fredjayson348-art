@@ -3,7 +3,7 @@ Full-stack developer building websites and web apps with Python, Flask and JavaS
 
 ## Featured project
 
-### 📊 [Grade Tracker](https://github.com/fredjayson348-art/Grade-tracker)
+### 📊 [Grade Tracker](https://github.com/fredjayson348-art/Grade-tracker) · [Live demo](https://fredjayson.pythonanywhere.com)
 A full-stack web app for tracking weighted course grades and GPA.
 - User accounts with login
 - “What do I need?” solver and what-if calculator
