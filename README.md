@@ -5,16 +5,15 @@ Full-stack developer building websites and web apps with Python, Flask and JavaS
 
 ### 🎤 Entertainment Kings
 A booking website for a client. Code is private.
-
 **[View the live site](https://karaokekings.netlify.app/)**
 
-### 📊 [Grade Tracker](https://github.com/fredjayson348-art/Grade-tracker) · [Live demo](https://fredjayson.pythonanywhere.com)
+### <img src="https://raw.githubusercontent.com/fredjayson348-art/Grade-tracker/main/images/grade-tracker-logo.png" width="24" alt=""> [Grade Tracker](https://github.com/fredjayson348-art/Grade-tracker) · [Live demo](https://fredjayson.pythonanywhere.com)
+
 A full-stack web app for tracking weighted course grades and GPA.
 - User accounts with login
 - “What do I need?” solver and what-if calculator
 - Credit-weighted GPA, grade trends, JSON/CSV export
 - 80 automated tests
-### <img src="https://raw.githubusercontent.com/fredjayson348-art/Grade-tracker/main/images/grade-tracker-logo.png" width="24" alt=""> [Grade Tracker](https://github.com/fredjayson348-art/Grade-tracker) · [Live demo](https://fredjayson.pythonanywhere.com)
 
 Built with: Python, Flask, SQLite, JavaScript
 
