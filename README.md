@@ -14,6 +14,7 @@ A full-stack web app for tracking weighted course grades and GPA.
 - “What do I need?” solver and what-if calculator
 - Credit-weighted GPA, grade trends, JSON/CSV export
 - 80 automated tests
+### <img src="https://raw.githubusercontent.com/fredjayson348-art/Grade-tracker/main/images/grade-tracker-logo.png" width="24" alt=""> [Grade Tracker](https://github.com/fredjayson348-art/Grade-tracker) · [Live demo](https://fredjayson.pythonanywhere.com)
 
 Built with: Python, Flask, SQLite, JavaScript
 
