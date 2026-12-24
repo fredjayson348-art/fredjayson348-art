@@ -1,7 +1,12 @@
 # Hi, I’m Fred 👋
 Full-stack developer building websites and web apps with Python, Flask and JavaScript.
 
-## Featured project
+## Featured projects
+
+### 🎤 Entertainment Kings
+A booking website for a client. Code is private.
+
+**[View the live site](https://karaokekings.netlify.app/)**
 
 ### 📊 [Grade Tracker](https://github.com/fredjayson348-art/Grade-tracker) · [Live demo](https://fredjayson.pythonanywhere.com)
 A full-stack web app for tracking weighted course grades and GPA.
@@ -16,11 +21,7 @@ Built with: Python, Flask, SQLite, JavaScript
 - 💸 [Expense Tracker](https://github.com/fredjayson348-art/Expense-tracker): command-line expense tracker in Python
 - 🤖 [WhatsApp Bot](https://github.com/fredjayson348-art/whatsapp-bot): JavaScript bot with commands and reminders
 
-## Featured project: Entertainment Kings
-A booking website for a client. Code is private.
-
-**[View the live site](https://karaokekings.netlify.app/)**
-
 ## Contact me
 📩 fredjayson348@gmail.com
- [@fredkekeli21](https://x.com/fredkekeli21)
+
+[@fredkekeli21](https://x.com/fredkekeli21)
