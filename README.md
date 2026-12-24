@@ -16,10 +16,11 @@ Built with: Python, Flask, SQLite, JavaScript
 - 💸 [Expense Tracker](https://github.com/fredjayson348-art/Expense-tracker): command-line expense tracker in Python
 - 🤖 [WhatsApp Bot](https://github.com/fredjayson348-art/whatsapp-bot): JavaScript bot with commands and reminders
 
-## Currently building
-🎬 Entertainment Kings
-link: https://karaokekings.netlify.app/
+## Featured project: Entertainment Kings
+A booking website for a client. Code is private.
+
+**[View the live site](https://karaokekings.netlify.app/)**
 
 ## Contact me
 📩 fredjayson348@gmail.com
-🐦🐦 [@fredkekeli21](https://x.com/fredkekeli21)
+ [@fredkekeli21](https://x.com/fredkekeli21)
