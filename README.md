@@ -21,6 +21,18 @@ Built with: Python, Flask, SQLite, JavaScript
 - 💸 [Expense Tracker](https://github.com/fredjayson348-art/Expense-tracker): command-line expense tracker in Python
 - 🤖 [WhatsApp Bot](https://github.com/fredjayson348-art/whatsapp-bot): JavaScript bot with commands and reminders
 
+
+## Certifications
+
+| Course (Mercor) | Completed | Verify |
+|---|---|---|
+| Building Better AI with Human Expertise | 29 Dec 2026 | [MRC-2026-P7M42YHE](https://work.mercor.com/learn/verify/MRC-2026-P7M42YHE) |
+| Mastering Model Mechanics | 29 Dec 2026 | [MRC-2026-N4TRXLFF](https://work.mercor.com/learn/verify/MRC-2026-N4TRXLFF) |
+| Introduction to Agents | 28 Dec 2026 | [MRC-2026-BY29NDVJ](https://work.mercor.com/learn/verify/MRC-2026-BY29NDVJ) |
+
+
+
+
 ## Contact me
 📩 fredjayson348@gmail.com
 
