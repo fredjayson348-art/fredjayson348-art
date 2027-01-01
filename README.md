@@ -29,6 +29,7 @@ Built with: Python, Flask, SQLite, JavaScript
 | Building Better AI with Human Expertise | 29 Dec 2026 | [MRC-2026-P7M42YHE](https://work.mercor.com/learn/verify/MRC-2026-P7M42YHE) |
 | Mastering Model Mechanics | 29 Dec 2026 | [MRC-2026-N4TRXLFF](https://work.mercor.com/learn/verify/MRC-2026-N4TRXLFF) |
 | Introduction to Agents | 28 Dec 2026 | [MRC-2026-BY29NDVJ](https://work.mercor.com/learn/verify/MRC-2026-BY29NDVJ) |
+| Shaping Safe and Aligned AI | 1 Jan 2027 | [MRC-2027-6LQKLPXX](https://work.mercor.com/learn/verify/MRC-2027-6LQKLPXX) |
 
 <details>
 <summary>View certificates</summary>
@@ -38,6 +39,8 @@ Built with: Python, Flask, SQLite, JavaScript
 <img src="mercor-certificate-MRC-2026-N4TRXLFF.png" width="600" alt="Mastering Model Mechanics certificate">
 
 <img src="mercor-certificate-MRC-2026-BY29NDVJ.png" width="600" alt="Introduction to Agents certificate">
+
+<img src="mercor-certificate-MRC-2027-6LQKLPXX.png" width="600" alt="Shaping Safe and Aligned AI certificate">
 
 </details>
 
